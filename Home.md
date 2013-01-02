@@ -2,4 +2,4 @@ For non technical information about this project, see the [OpenGenderTracker Pro
 
 ## Sections:
 
-[Architecture Planning](architecture-planning)
+[Architecture Planning](wiki/architecture-planning)
