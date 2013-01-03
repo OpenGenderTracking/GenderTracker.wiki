@@ -2,13 +2,18 @@ Brainstorming Images
 
 There will be four components to GenderTracker:
 
-* DataManager
-** Importer
-** Parser
-* StorageManager
-* MetricRunner
-* OutputManager
+* [DataManager](#data-manager)
 
+** [Importer](#importer)
+** [Parser](#parser)
+
+*** [Article](#article)
+
+* [StorageManager](#storageManager)
+* [MetricRunner](#MetricRunner)
+* [OutputManager](#OutputManager)
+
+<a name="importer"></a>
 ### Importer
 
 Responsible for handling the import of data. It should have the following methods:
@@ -22,6 +27,7 @@ There will be some basic importers:
 
 Note this doesn't do any actual parsing, it just passes on the elements it extracts back to whoever instantiated it so it can be passed to a parser.
 
+<a name="parser"></a>
 ### Parser
 
 Converts the data that comes from the Importers into [Article](#article).
