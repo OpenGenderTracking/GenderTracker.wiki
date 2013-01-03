@@ -55,7 +55,7 @@ The MetricRunner is responsible for knowing:
 
 * What [metric](#metric)s should be computed on an article
 * What metrics are currently running (maintain a job queue)
-* W
+* Where each metric should report its result (or what should happen with the result.)
 
 MetricRunner needs to report the results of every job. These results either:
 1. Get written to a database
@@ -66,6 +66,7 @@ MetricRunner needs to report the results of every job. These results either:
 
 1. Not sure if we should separate storage from the reporting aspect... Not even sure the reporting aspect is necessary.
 
+<a name="metric"></a>
 ### Metric
 
 A metric takes in a single article.
@@ -82,7 +83,7 @@ A Metric has:
 
 #### Questions
 
-What about metrics that need to know the metrics of their other articles? For example, if we build a classifier? I think this assumes you had to have built it outside the context of this system.
+1. What about metrics that need to know the metrics of their other articles? For example, if we build a classifier? I think this assumes you had to have built it outside the context of this system.
 
 
 
