@@ -1,5 +1,25 @@
 Brainstorming Images
 
+There will be four components to GenderTracker:
+
+* ImportManager
+* StorageManager
+* MetricRunner
+* OutputManager
+
+### ImportManater
+
+Responsible for handling the import of data. 
+There will be a generic version that is able to take in:
+
+* A URL
+* A local file
+* A string
+
+Retrieve that data and return it in the form of a [TextFragment](#text-fragment)
+
+
+
 
 TODO: Translate images below to actual plan... 
 
