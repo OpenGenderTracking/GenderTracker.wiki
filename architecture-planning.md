@@ -24,7 +24,7 @@ Note this doesn't do any actual parsing, it just passes on the elements it extra
 
 ### Parser
 
-Converts the data that comes from the Importers into "Article":#article.
+Converts the data that comes from the Importers into [Article](#article).
 
 For each source, a new parser will need to be created. I'm envisioning them for:
 
