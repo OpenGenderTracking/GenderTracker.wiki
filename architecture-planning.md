@@ -8,7 +8,7 @@ There will be four components to GenderTracker:
      * [Article](#article)
 * [MetricRunner](#metric-runner)
  * [Metric](#metric)
-* [StorageManager](#storageManager)
+* [StorageManager](#storage-manager)
 * [OutputManager](#OutputManager)
 
 <a name="importer"></a>
@@ -85,7 +85,10 @@ A Metric has:
 
 1. What about metrics that need to know the metrics of their other articles? For example, if we build a classifier? I think this assumes you had to have built it outside the context of this system.
 
+<a name="storage-manager"></a>
+## StorageManager
 
+Responsible for 
 
 TODO: Translate images below to actual plan... 
 
