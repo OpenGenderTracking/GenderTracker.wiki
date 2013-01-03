@@ -24,7 +24,7 @@ Note this doesn't do any actual parsing, it just passes on the elements it extra
 
 ### Parser
 
-Converts the data that comes from the Importers into [Article](wiki/architecture-planning#article).
+Converts the data that comes from the Importers into "Article":#article).
 
 For each source, a new parser will need to be created. I'm envisioning them for:
 
@@ -32,7 +32,7 @@ For each source, a new parser will need to be created. I'm envisioning them for:
 * GlobeParser
 * GuardianParser etc...
 
-<a name="article" />
+<a name="article"></a>
 #### Article
 
 An Article is a generic structured version of input text content. It will have some set properties like:
