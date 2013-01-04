@@ -1,4 +1,6 @@
-Brainstorming Images
+# Overall High Level Layout
+
+![Diagram](http://gyazo.com/6075a6c962ea531a54c0bc24bca2b455.png?1357311994)
 
 There will be four components to GenderTracker:
 
