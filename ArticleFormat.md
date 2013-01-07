@@ -3,10 +3,10 @@
 ```json
 
 { 
-  id : "<string>",
-  title : "<string>",
-  body : "<string>",
-  original_body : "<string>"
+  "id" : "<string>",
+  "title" : "<string>",
+  "body" : "<string>",
+  "original_body" : "<string>"
 }
 
 ```
