@@ -4,3 +4,4 @@ Current plan: http://oksoclap.com/IYjaLQ6pMh
 
 ## Sections:
 [Architecture Planning](wiki/architecture-planning)
+[Article Format](wiki/articleFormat)
