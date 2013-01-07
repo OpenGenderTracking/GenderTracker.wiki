@@ -3,5 +3,6 @@ For non technical information about this project, see the [OpenGenderTracker Pro
 Current plan: http://oksoclap.com/IYjaLQ6pMh
 
 ## Sections:
-[Architecture Planning](wiki/architecture-planning)
-[Article Format](wiki/articleFormat)
+
+* [Architecture Planning](wiki/architecture-planning)
+* [Article Format](wiki/articleFormat)
