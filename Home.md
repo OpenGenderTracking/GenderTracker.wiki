@@ -1,4 +1,4 @@
-For non technical information about this project, see the [OpenGenderTracker Project Website](http://opengendertracker.github.com).
+For non technical information about this project, see the [OpenGenderTracker Project Website](http://opengendertracking.github.io/).
 
 Current plan: http://oksoclap.com/IYjaLQ6pMh
 
